@@ -368,6 +368,33 @@
             color: var(--grey);
         }
 
+        .text-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: var(--gold);
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        .text-link:hover {
+            color: var(--white);
+        }
+
+        .extra {
+            max-width: 1200px;
+            margin: 45px auto 0;
+            padding: 35px;
+            border: 1px solid var(--border);
+        }
+
+        .extra h3 {
+            margin-bottom: 12px;
+        }
+
+        .extra p {
+            color: var(--grey);
+        }
+
         /* PRISER */
 
         .prices,
@@ -584,7 +611,7 @@
 
         /* TABLET OG MOBIL */
 
-        @media (max-width: 1100px) {
+        @media (max-width: 1200px) {
 
             html {
                 scroll-padding-top: 88px;
@@ -739,6 +766,7 @@
         <a href="#kontor">Kontor</a>
         <a href="#priser">Priser</a>
         <a href="#galleri">Galleri</a>
+        <a href="moedelokaler.html">Møder &amp; events</a>
         <a href="#garage">MARTY’s Garage</a>
         <a href="#kontakt">Kontakt</a>
         <a href="#kontakt" class="button">Book en fremvisning</a>
@@ -784,6 +812,8 @@
         faciliteter og en central beliggenhed?
         Hos MARTY’S får du fleksible arbejdspladser,
         moderne mødelokaler og inspirerende fællesarealer.
+        Uanset om du kalder det kontorhotel, coworking eller
+        kontorfællesskab, er her plads til at arbejde.
     </p>
 
 </section>
@@ -819,7 +849,9 @@
             <p>
                 Moderne Teams-klare mødelokaler til møder,
                 præsentationer og online samarbejde.
+                Kan også lejes af gæster udefra.
             </p>
+            <a class="text-link" href="moedelokaler.html">Se priser og lokaler</a>
         </div>
 
         <div class="feature">
@@ -846,6 +878,15 @@
             </p>
         </div>
 
+    </div>
+
+    <div class="extra">
+        <h3>Virksomhedsadresse i Odense</h3>
+        <p>
+            Har du brug for en professionel adresse uden fast kontorplads?
+            Du kan også leje en virksomhedsadresse hos MARTY’S.
+        </p>
+        <a class="text-link" href="mailto:info@martys.dk?subject=Virksomhedsadresse">Hør om pris og muligheder</a>
     </div>
 
 </section>
@@ -988,7 +1029,12 @@
 
         <details>
             <summary>Er der mødelokaler?</summary>
-            <p>Ja. Vi har moderne, Teams-klare mødelokaler til møder, præsentationer og online samarbejde.</p>
+            <p>Ja. Vi har to mødelokaler med plads til op til 6 personer. De kan også lejes af folk udefra for 500 kr. i timen ekskl. moms. <a href="moedelokaler.html">Se mødelokalerne</a>.</p>
+        </details>
+
+        <details>
+            <summary>Kan jeg få en virksomhedsadresse uden at leje kontor?</summary>
+            <p>Ja, vi tilbyder virksomhedsadresse på Kildemosevej 13, 5000 Odense C. Kontakt os og hør om pris og vilkår.</p>
         </details>
 
         <details>
@@ -1110,6 +1156,7 @@
             <a href="#kontor">Kontor</a>
             <a href="#priser">Priser</a>
             <a href="#galleri">Galleri</a>
+            <a href="moedelokaler.html">Møder og events</a>
             <a href="#faq">Spørgsmål og svar</a>
             <a href="#kontakt">Kontakt</a>
             <a href="https://martysgarage.dk/"
