@@ -8,8 +8,8 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
 
-    <title>MARTY’S | Eksklusive kontorer i Odense</title>
-    <meta name="description" content="Eksklusive kontorpladser, private kontorer og moderne mødelokaler centralt i Odense.">
+    <title>Kontorfællesskab og kontor til leje i Odense | MARTY’S</title>
+    <meta name="description" content="Lej flyverplads eller privat kontor til 2-8 personer i Odense C. Eksklusivt kontorfællesskab med mødelokaler og gratis parkering. Fra 2.500 kr./md. ekskl. moms.">
     <link rel="canonical" href="https://martys.dk/">
     <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -22,8 +22,8 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="da_DK">
     <meta property="og:site_name" content="MARTY’S">
-    <meta property="og:title" content="MARTY’S | Eksklusive kontorer i Odense">
-    <meta property="og:description" content="Eksklusive kontorpladser, private kontorer og moderne mødelokaler centralt i Odense.">
+    <meta property="og:title" content="Kontorfællesskab og kontor til leje i Odense | MARTY’S">
+    <meta property="og:description" content="Lej flyverplads eller privat kontor til 2-8 personer i Odense C. Eksklusivt kontorfællesskab med mødelokaler og gratis parkering. Fra 2.500 kr./md. ekskl. moms.">
     <meta property="og:url" content="https://martys.dk/">
     <meta property="og:image" content="https://martys.dk/images/martys-deling.jpg">
     <meta property="og:image:width" content="1200">
@@ -39,7 +39,7 @@
         "name": "MARTY’S",
         "url": "https://martys.dk/",
         "image": "https://martys.dk/images/martys-deling.jpg",
-        "description": "Eksklusive kontorpladser, private kontorer og moderne mødelokaler centralt i Odense.",
+        "description": "Eksklusivt kontorfællesskab i Odense C med flyverpladser, private kontorer og mødelokaler.",
         "telephone": "+4523401412",
         "email": "info@martys.dk",
         "taxID": "45159094",
@@ -49,6 +49,68 @@
             "postalCode": "5000",
             "addressLocality": "Odense C",
             "addressCountry": "DK"
+        },
+        "logo": "https://martys.dk/images/apple-touch-icon.png",
+        "priceRange": "Fra 2500 DKK pr. måned ekskl. moms",
+        "areaServed": {
+            "@type": "City",
+            "name": "Odense"
+        },
+        "amenityFeature": [
+            {
+                "@type": "LocationFeatureSpecification",
+                "name": "Mødelokaler",
+                "value": true
+            },
+            {
+                "@type": "LocationFeatureSpecification",
+                "name": "Internet",
+                "value": true
+            },
+            {
+                "@type": "LocationFeatureSpecification",
+                "name": "Kaffe",
+                "value": true
+            },
+            {
+                "@type": "LocationFeatureSpecification",
+                "name": "Gratis parkering",
+                "value": true
+            }
+        ],
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Kontorpladser",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Flyverplads i kontorfællesskab i Odense"
+                    },
+                    "priceSpecification": {
+                        "@type": "UnitPriceSpecification",
+                        "minPrice": 2500,
+                        "priceCurrency": "DKK",
+                        "unitText": "måned",
+                        "valueAddedTaxIncluded": false
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Privat kontor i Odense"
+                    },
+                    "priceSpecification": {
+                        "@type": "UnitPriceSpecification",
+                        "minPrice": 4300,
+                        "priceCurrency": "DKK",
+                        "unitText": "måned",
+                        "valueAddedTaxIncluded": false
+                    }
+                }
+            ]
         }
     }
     </script>
@@ -362,6 +424,47 @@
             transform: scale(1.015);
         }
 
+        /* SPØRGSMÅL OG SVAR */
+
+        .faq {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .faq h2 {
+            margin-bottom: 35px;
+        }
+
+        .faq details {
+            border-top: 1px solid var(--border);
+        }
+
+        .faq details:last-of-type {
+            border-bottom: 1px solid var(--border);
+        }
+
+        .faq summary {
+            padding: 18px 0;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        .faq summary:hover {
+            color: var(--gold);
+        }
+
+        .faq details p {
+            margin: 0;
+            padding: 0 0 22px;
+            color: var(--grey);
+        }
+
+        .faq a {
+            color: var(--white);
+            text-decoration: underline;
+            white-space: nowrap;
+        }
+
         /* MARTY'S GARAGE */
 
         .garage-grid {
@@ -650,13 +753,13 @@
 
     <div class="hero-content">
 
-        <span class="eyebrow">MARTY’S · Kontor i Odense</span>
+        <span class="eyebrow">Kontorfællesskab i Odense</span>
 
         <h1>Et kontor, du glæder dig til at møde ind på.</h1>
 
         <p class="hero-text">
-            Eksklusive kontorpladser i professionelle omgivelser
-            midt i Odense.
+            Eksklusivt kontorfællesskab midt i Odense med flyverpladser,
+            private kontorer og mødelokaler.
         </p>
 
         <div class="button-group">
@@ -672,7 +775,7 @@
 <section class="intro" id="kontor">
 
     <div class="section-title">
-        <span class="eyebrow">MARTY’S</span>
+        <span class="eyebrow">Kontorfællesskab i Odense</span>
         <h2>Mere end bare et kontor</h2>
     </div>
 
@@ -687,6 +790,11 @@
 
 
 <section class="features">
+
+    <div class="section-title">
+        <span class="eyebrow">Faciliteter</span>
+        <h2>Det får du hos MARTY’S</h2>
+    </div>
 
     <div class="feature-grid">
 
@@ -747,7 +855,7 @@
 
     <div class="section-title">
         <span class="eyebrow">Fleksible muligheder</span>
-        <h2>Find din plads</h2>
+        <h2>Kontorplads og kontor til leje</h2>
     </div>
 
     <div class="price-grid">
@@ -773,7 +881,7 @@
 
     <div class="section-title">
         <span class="eyebrow">Se omgivelserne</span>
-        <h2>MARTY’S</h2>
+        <h2>Indenfor hos MARTY’S</h2>
     </div>
 
     <div class="gallery-grid">
@@ -855,6 +963,48 @@
              alt="Badeværelse med kobberhåndvask og rundt spejl med lys"
              loading="lazy">
 
+
+    </div>
+
+</section>
+
+
+<section class="questions" id="faq">
+
+    <div class="faq">
+
+        <span class="eyebrow">Godt at vide</span>
+        <h2>Spørgsmål om kontor i Odense</h2>
+
+        <details>
+            <summary>Hvad koster en kontorplads i Odense hos MARTY’S?</summary>
+            <p>En flyverplads koster fra 2.500 kr. om måneden, og et privat kontor koster fra 4.300 kr. om måneden. Begge priser er ekskl. moms.</p>
+        </details>
+
+        <details>
+            <summary>Hvor store er de private kontorer?</summary>
+            <p>De private kontorer er lukkede og har plads til 2, 4 eller op til 8 personer.</p>
+        </details>
+
+        <details>
+            <summary>Er der mødelokaler?</summary>
+            <p>Ja. Vi har moderne, Teams-klare mødelokaler til møder, præsentationer og online samarbejde.</p>
+        </details>
+
+        <details>
+            <summary>Er der parkering?</summary>
+            <p>Ja, der er gode og gratis parkeringsmuligheder.</p>
+        </details>
+
+        <details>
+            <summary>Hvor ligger kontorfællesskabet?</summary>
+            <p>Du finder MARTY’S på Kildemosevej 13, 5000 Odense C, under samme tag som MARTY’s Garage.</p>
+        </details>
+
+        <details>
+            <summary>Hvordan får jeg en fremvisning?</summary>
+            <p>Skriv til <a href="mailto:info@martys.dk">info@martys.dk</a>, eller ring til Martin på <a href="tel:+4523401412">+45 23 40 14 12</a> eller Mie på <a href="tel:+4528345288">+45 28 34 52 88</a>.</p>
+        </details>
 
     </div>
 
@@ -960,6 +1110,7 @@
             <a href="#kontor">Kontor</a>
             <a href="#priser">Priser</a>
             <a href="#galleri">Galleri</a>
+            <a href="#faq">Spørgsmål og svar</a>
             <a href="#kontakt">Kontakt</a>
             <a href="https://martysgarage.dk/"
                target="_blank"
