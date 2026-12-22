@@ -42,6 +42,7 @@
         "description": "Eksklusive kontorpladser, private kontorer og moderne mødelokaler centralt i Odense.",
         "telephone": "+4523401412",
         "email": "info@martys.dk",
+        "taxID": "45159094",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "Kildemosevej 13",
@@ -103,6 +104,19 @@
 
         nav a:hover {
             color: #c5a46d;
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-shrink: 0;
+            padding: 12px 14px;
+            background: rgba(11, 11, 11, .6);
+            border: 1px solid #c5a46d;
+            color: #fff;
+            font: inherit;
+            font-size: 14px;
+            letter-spacing: 1px;
+            cursor: pointer;
         }
 .contact-logo {
     margin-top: 55px;
@@ -357,6 +371,13 @@
             font-size: 13px;
         }
 
+        @media (max-width: 400px) {
+
+            .logo img {
+                width: 180px;
+            }
+        }
+
         @media (max-aspect-ratio: 4/5) {
 
             .hero {
@@ -375,8 +396,38 @@
 
         @media (max-width: 800px) {
 
+            header {
+                padding: 30px 25px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
             nav {
                 display: none;
+                position: absolute;
+                top: 100%;
+                left: 25px;
+                right: 25px;
+                padding: 10px 25px;
+                background: #0b0b0b;
+                border: 1px solid #c5a46d;
+            }
+
+            nav.open {
+                display: block;
+            }
+
+            nav a {
+                display: block;
+                margin-left: 0;
+                padding: 14px 0;
+                font-size: 16px;
+            }
+
+            nav a + a {
+                border-top: 1px solid #282828;
             }
 
             .feature-grid,
@@ -407,7 +458,12 @@
     <img src="images/martys_rect_clean_transparent.png" alt="MARTY'S" width="1512" height="1040">
 </div>
 
-    <nav aria-label="Hovedmenu">
+    <button class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navigation">MENU ☰</button>
+
+    <nav id="navigation" aria-label="Hovedmenu">
         <a href="#office">Office</a>
         <a href="#priser">Priser</a>
         <a href="#galleri">Galleri</a>
@@ -684,8 +740,9 @@
 </main>
 
 <footer>
-    © MARTY'S · Kildemosevej 13 · 5000 Odense C
+    © MARTY'S · Kildemosevej 13 · 5000 Odense C · CVR: 45159094
 </footer>
+<script src="script.js" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c4c6f8fe47b94898b8771ff03f955128"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
