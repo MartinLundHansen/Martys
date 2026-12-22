@@ -3,9 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- SIKKERHED: kun egne filer og Cloudflare-statistik må indlæses -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
     <title>MARTY'S | Eksklusive kontorer i Odense</title>
     <meta name="description" content="Eksklusive kontorpladser, private kontorer og moderne mødelokaler centralt i Odense.">
+    <link rel="canonical" href="https://martys.dk/">
+    <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+    <!-- HENT FORSIDEBILLEDET TIDLIGT -->
+    <link rel="preload" as="image" type="image/webp" href="images/forside-mobil.webp" media="(max-aspect-ratio: 4/5)" fetchpriority="high">
+    <link rel="preload" as="image" type="image/webp" href="images/forside-2200.webp" media="not all and (max-aspect-ratio: 4/5)" fetchpriority="high">
+
+    <!-- DELING PÅ SOCIALE MEDIER -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="da_DK">
+    <meta property="og:site_name" content="MARTY'S">
+    <meta property="og:title" content="MARTY'S | Eksklusive kontorer i Odense">
+    <meta property="og:description" content="Eksklusive kontorpladser, private kontorer og moderne mødelokaler centralt i Odense.">
+    <meta property="og:url" content="https://martys.dk/">
+    <meta property="og:image" content="https://martys.dk/images/martys-deling.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- VIRKSOMHEDSDATA TIL SØGEMASKINER -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://martys.dk/#business",
+        "name": "MARTY’S",
+        "url": "https://martys.dk/",
+        "image": "https://martys.dk/images/martys-deling.jpg",
+        "description": "Eksklusive kontorpladser, private kontorer og moderne mødelokaler centralt i Odense.",
+        "telephone": "+4523401412",
+        "email": "info@martys.dk",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Kildemosevej 13",
+            "postalCode": "5000",
+            "addressLocality": "Odense C",
+            "addressCountry": "DK"
+        }
+    }
+    </script>
 
     <style>
         * {
@@ -43,13 +88,9 @@
             width: 240px;
             height: auto;
             display: block;
-         
+
             filter: invert(70%) sepia(25%) saturate(700%)
             hue-rotate(355deg) brightness(90%) contrast(85%);
-        }
-
-        .logo span {
-            color: #c5a46d;
         }
 
         nav a {
@@ -88,7 +129,7 @@
             padding: 120px 20px 80px;
             background:
                 linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.75)),
-                url("images/K13_7.jpg") center/cover no-repeat;
+                url("images/forside-2200.webp") center/cover no-repeat;
         }
 
         .hero-content {
@@ -108,14 +149,6 @@
             letter-spacing: 8px;
             font-weight: 500;
             line-height: .95;
-        }
-
-        h1 span {
-            display: block;
-            font-size: .27em;
-            letter-spacing: 14px;
-            color: #c5a46d;
-            margin-top: 25px;
         }
 
         .hero-text {
@@ -320,11 +353,27 @@
             border-top: 1px solid #222;
             padding: 35px;
             text-align: center;
-            color: #666;
+            color: #8a8a8a;
             font-size: 13px;
         }
 
-        @media(max-width: 800px) {
+        @media (max-aspect-ratio: 4/5) {
+
+            .hero {
+                background-image:
+                    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.75)),
+                    url("images/forside-mobil.webp");
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+        }
+
+        @media (max-width: 800px) {
 
             nav {
                 display: none;
@@ -355,16 +404,18 @@
 
 <header>
     <div class="logo">
-    <img src="images/martys_rect_clean_transparent.png" alt="MARTY'S">
+    <img src="images/martys_rect_clean_transparent.png" alt="MARTY'S" width="1512" height="1040">
 </div>
 
-    <nav>
+    <nav aria-label="Hovedmenu">
         <a href="#office">Office</a>
         <a href="#priser">Priser</a>
         <a href="#galleri">Galleri</a>
         <a href="#kontakt">Kontakt</a>
     </nav>
 </header>
+
+<main>
 
 
 <section class="hero">
@@ -377,7 +428,6 @@
 
         <h1>
             MARTY'S
-            <span></span>
         </h1>
 
         <p class="hero-text">
@@ -453,7 +503,7 @@
 
         <div class="feature">
             <div class="feature-number">05</div>
-            <h3>Internet & kaffe</h3>
+            <h3>Internet &amp; kaffe</h3>
             <p>
                 Hurtigt internet, kaffe og de faciliteter,
                 der får arbejdsdagen til at fungere.
@@ -509,17 +559,83 @@
 
     <div class="gallery-grid">
 
-        <img src="images/K13_1.jpg" alt="MARTY'S">
-        <img src="images/K13_2.jpg" alt="MARTY'S">
-        <img src="images/K13_3.jpg" alt="MARTY'S">
-        <img src="images/K13_4.jpg" alt="MARTY'S">
-        <img src="images/K13_5.jpg" alt="MARTY'S">
-        <img src="images/K13_6.jpg" alt="MARTY'S">
-        <img src="images/K13_7.jpg" alt="MARTY'S">
-        <img src="images/K13_9.jpg" alt="MARTY'S">
-        <img src="images/K13_11.jpg" alt="MARTY'S">
-        <img src="images/K13_12.jpg" alt="MARTY'S">
-        <img src="images/K13_13.jpg" alt="MARTY'S">
+        <img src="images/K13_1-640.webp"
+             srcset="images/K13_1-640.webp 640w, images/K13_1-1080.webp 1080w"
+             sizes="(max-width: 800px) calc(100vw - 50px), 390px"
+             width="1080" height="1620"
+             alt="Tørrede blomster i glasvase på et mørkt mødebord"
+             loading="lazy">
+
+        <img src="images/K13_2-640.webp"
+             srcset="images/K13_2-640.webp 640w, images/K13_2-1080.webp 1080w"
+             sizes="(max-width: 800px) calc(100vw - 50px), 390px"
+             width="1080" height="1620"
+             alt="Farverigt kunstværk på væggen hos MARTY’S"
+             loading="lazy">
+
+        <img src="images/K13_3-640.webp"
+             srcset="images/K13_3-640.webp 640w, images/K13_3-1280.webp 1280w"
+             sizes="(max-width: 800px) max(535px, calc(100vw - 50px)), 640px"
+             width="1280" height="853"
+             alt="Rund kobberhåndvask på mørk bordplade"
+             loading="lazy">
+
+        <img src="images/K13_4-640.webp"
+             srcset="images/K13_4-640.webp 640w, images/K13_4-1280.webp 1280w"
+             sizes="(max-width: 800px) max(535px, calc(100vw - 50px)), 640px"
+             width="1280" height="853"
+             alt="Mødelokale med glasvæg, mødebord og stole"
+             loading="lazy">
+
+        <img src="images/K13_5-640.webp"
+             srcset="images/K13_5-640.webp 640w, images/K13_5-1080.webp 1080w"
+             sizes="(max-width: 800px) calc(100vw - 50px), 390px"
+             width="1080" height="1620"
+             alt="Indbyggede vinskabe i mørkt træ"
+             loading="lazy">
+
+        <img src="images/K13_6-640.webp"
+             srcset="images/K13_6-640.webp 640w, images/K13_6-1280.webp 1280w"
+             sizes="(max-width: 800px) max(535px, calc(100vw - 50px)), 640px"
+             width="1280" height="720"
+             alt="Trappe med glasgelænder og fællesområde"
+             loading="lazy">
+
+        <img src="images/K13_7-640.webp"
+             srcset="images/K13_7-640.webp 640w, images/K13_7-1280.webp 1280w"
+             sizes="(max-width: 800px) max(535px, calc(100vw - 50px)), 640px"
+             width="1280" height="720"
+             alt="Stort mødelokale med langbord og skærm på væggen"
+             loading="lazy">
+
+        <img src="images/K13_9-640.webp"
+             srcset="images/K13_9-640.webp 640w, images/K13_9-1280.webp 1280w"
+             sizes="(max-width: 800px) max(535px, calc(100vw - 50px)), 640px"
+             width="1280" height="720"
+             alt="Privat kontor med fire arbejdspladser"
+             loading="lazy">
+
+        <img src="images/K13_11-640.webp"
+             srcset="images/K13_11-640.webp 640w, images/K13_11-1280.webp 1280w"
+             sizes="(max-width: 800px) max(535px, calc(100vw - 50px)), 640px"
+             width="1280" height="720"
+             alt="Lyst privat kontor med to arbejdspladser og blomster"
+             loading="lazy">
+
+        <img src="images/K13_12-640.webp"
+             srcset="images/K13_12-640.webp 640w, images/K13_12-1280.webp 1280w"
+             sizes="(max-width: 800px) max(535px, calc(100vw - 50px)), 640px"
+             width="1280" height="720"
+             alt="Åbent kontormiljø med arbejdspladser og glasvægge"
+             loading="lazy">
+
+        <img src="images/K13_13-640.webp"
+             srcset="images/K13_13-640.webp 640w, images/K13_13-1080.webp 1080w"
+             sizes="(max-width: 800px) calc(100vw - 50px), 390px"
+             width="1080" height="1920"
+             alt="Badeværelse med kobberhåndvask og rundt spejl med lys"
+             loading="lazy">
+
 
     </div>
 
@@ -557,15 +673,15 @@
         </div>
 
         <div class="contact-logo">
-    <img src="images/martys_rect_clean_transparent.png" alt="MARTY'S">
+    <img src="images/martys_rect_clean_transparent.png" alt="MARTY'S" width="1512" height="1040" loading="lazy">
         </div>
 
-    
-    
+
     </div>
 
 </section>
 
+</main>
 
 <footer>
     © MARTY'S · Kildemosevej 13 · 5000 Odense C
