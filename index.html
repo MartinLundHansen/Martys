@@ -360,6 +360,14 @@
             color: #c5a46d;
         }
 
+        .person {
+            white-space: nowrap;
+        }
+
+        .divider {
+            margin: 0 10px;
+        }
+
         .people {
             margin-top: 15px;
             color: #999;
@@ -449,6 +457,14 @@
 
             section {
                 padding: 80px 25px;
+            }
+
+            .person {
+                display: block;
+            }
+
+            .divider {
+                display: none;
             }
 
             .price-card {
@@ -730,9 +746,9 @@
         </p>
 
         <div class="people">
-            Martin · <a href="tel:+4523401412">+45 23 40 14 12</a>
-&nbsp;&nbsp; | &nbsp;&nbsp;
-            Mie · <a href="tel:+4528345288">+45 28 34 52 88</a>
+            <span class="person">Martin · <a href="tel:+4523401412">+45 23 40 14 12</a></span>
+            <span class="divider" aria-hidden="true">|</span>
+            <span class="person">Mie · <a href="tel:+4528345288">+45 28 34 52 88</a></span>
         </div>
 
         <div class="contact-logo">
