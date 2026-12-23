@@ -621,6 +621,19 @@
             margin: 0 10px;
         }
 
+        .contact-grid {
+            text-align: left;
+        }
+
+        .contact-grid h2 {
+            margin: 0 0 25px;
+            font-size: clamp(30px, 3.4vw, 46px);
+        }
+
+        .contact-grid .contact-details {
+            margin-top: 30px;
+        }
+
         /* FOOTER */
 
         footer {
@@ -1178,30 +1191,37 @@
 
 <section class="contact" id="kontakt">
 
-    <span class="eyebrow">Kom forbi</span>
+    <div class="garage-grid contact-grid">
 
-    <h2>Skal dit næste kontor være hos MARTY’S?</h2>
+        <img src="images/martin-og-mie-1440.webp"
+             srcset="images/martin-og-mie-800.webp 800w, images/martin-og-mie-1440.webp 1440w"
+             sizes="(max-width: 800px) 88vw, 700px"
+             width="1440" height="905"
+             alt="Martin og Mie, der står bag MARTY’S i Odense"
+             loading="lazy">
 
-    <p>
-        Kontakt os for en fremvisning og hør mere om mulighederne.
-    </p>
+        <div>
 
-    <a class="button" href="mailto:info@martys.dk">
-        Book en fremvisning
-    </a>
+            <span class="eyebrow">Kom forbi</span>
 
-    <div class="contact-details">
+            <h2>Skal dit næste kontor være hos MARTY’S?</h2>
 
-        <p>
-            <a href="mailto:info@martys.dk">
-                info@martys.dk
-            </a>
-        </p>
+            <p>
+                Vi er Martin og Mie, og vi viser dig gerne rundt.
+                Skriv eller ring, så finder vi en tid.
+            </p>
 
-        <div class="people">
-            <span class="person">Martin · <a href="tel:+4523401412">+45 23 40 14 12</a></span>
-            <span class="divider" aria-hidden="true">|</span>
-            <span class="person">Mie · <a href="tel:+4528345288">+45 28 34 52 88</a></span>
+            <a class="button" href="mailto:info@martys.dk">Book en fremvisning</a>
+
+            <div class="contact-details">
+                <p><a href="mailto:info@martys.dk">info@martys.dk</a></p>
+                <div class="people">
+                    <span class="person">Martin · <a href="tel:+4523401412">+45 23 40 14 12</a></span>
+                    <span class="divider" aria-hidden="true">|</span>
+                    <span class="person">Mie · <a href="tel:+4528345288">+45 28 34 52 88</a></span>
+                </div>
+            </div>
+
         </div>
 
     </div>
