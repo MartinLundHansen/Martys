@@ -38,3 +38,25 @@ const year = document.getElementById("year");
 if (year) {
     year.textContent = String(new Date().getFullYear());
 }
+
+/* GOOGLE MAPS - indlæses først, når den besøgende klikker */
+
+const loadMap = document.getElementById("load-map");
+
+if (loadMap) {
+
+    loadMap.addEventListener("click", function () {
+
+        const iframe = document.createElement("iframe");
+
+        iframe.title = "MARTY’S – Kildemosevej 13, Odense C";
+        iframe.referrerPolicy = "strict-origin-when-cross-origin";
+        iframe.allowFullscreen = true;
+        iframe.src =
+            "https://maps.google.com/maps?q=Kildemosevej%2013%2C%205000%20Odense%20C%2C%20Danmark&z=15&output=embed";
+
+        document.getElementById("google-map").replaceChildren(iframe);
+
+        iframe.focus();
+    });
+}
